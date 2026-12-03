@@ -4,8 +4,8 @@
 
 | 架构 | 安装包类型 | 下载直链 | SHA-256 |
 | :--- | :--- | :--- | :--- |
-| **Universal (Apple Silicon + Intel)** | macOS 磁盘镜像 `.dmg` | [HuixuTerm-0.1.0-universal-apple-darwin.dmg](https://github.com/huixuyun/Huixuyun-app/releases/download/shell-v0.1.0/HuixuTerm-0.1.0-universal-apple-darwin.dmg) | `c25f0fc3644aefb933de81deb74516a4a51aaa50691791d1c4556978dc2f8106` |
-| **Universal (Apple Silicon + Intel)** | 应用压缩包 `.tar.gz` | [HuixuTerm-0.1.0-universal-apple-darwin.tar.gz](https://github.com/huixuyun/Huixuyun-app/releases/download/shell-v0.1.0/HuixuTerm-0.1.0-universal-apple-darwin.tar.gz) | `e07047607e54746d4199eea989e369db6ae80bead2e6b7211662730de738d33b` |
+| **Universal (Apple Silicon + Intel)** | macOS 磁盘镜像 `.dmg` | [HuixuTerm-0.1.0-universal-apple-darwin.dmg](https://github.com/huixuyun/Huixuyun-app/releases/download/shell-v0.1.0/HuixuTerm-0.1.0-universal-apple-darwin.dmg) | `90842b00d0e6aaee72d487cdbd51e9b5c960498999f87d67b7b5561005a55d0f` |
+| **Universal (Apple Silicon + Intel)** | 应用压缩包 `.tar.gz` | [HuixuTerm-0.1.0-universal-apple-darwin.tar.gz](https://github.com/huixuyun/Huixuyun-app/releases/download/shell-v0.1.0/HuixuTerm-0.1.0-universal-apple-darwin.tar.gz) | `6d4a15a39b8c90a13ccace4db5723dfffedcfd51a80735c1a799f3c96d3830ed` |
 
 ---
 
