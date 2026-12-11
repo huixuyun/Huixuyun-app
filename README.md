@@ -10,7 +10,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | [Shell](./Shell) | **汇序云终端 · HuixuTerm**（GPU 加速双模运维终端） | `v0.1.0` | Linux · Windows · macOS | [查看下载](./Shell/README.md) · [Release](https://github.com/huixuyun/Huixuyun-app/releases/tag/shell-v0.1.0) |
 | [Desk](./Desk) | **汇序云桌面 · HuixuDesk** | 筹备发布中 | Linux · Windows · macOS · Android · iOS | [查看目录](./Desk/README.md) |
-| [Clash](./Clash) | **汇序云网络工具 · HuixuClash** | 筹备发布中 | Linux · Windows · macOS · Android · iOS | [查看目录](./Clash/README.md) |
+| [Clash](./Clash) | **汇序云网络工具 · HuixuClash** | `v0.2.0` | Linux（其他系统筹备中） | [查看下载](./Clash/README.md) · [Release](https://github.com/huixuyun/Huixuyun-app/releases/tag/clash-v0.2.0) |
 
 ---
 
@@ -28,6 +28,28 @@
 ```bash
 curl -fLO https://github.com/huixuyun/Huixuyun-app/releases/download/shell-v0.1.0/huixuterm_0.1.0_amd64.deb && sudo apt install -y ./huixuterm_0.1.0_amd64.deb
 ```
+
+---
+
+## 快速下载：汇序云网络工具（HuixuClash `v0.2.0`）
+
+| 系统平台 | 安装包 | 安装说明 |
+| :--- | :--- | :--- |
+| **Linux (Ubuntu/Debian x86_64)** | [lume_0.2.0_amd64.deb](https://github.com/huixuyun/Huixuyun-app/releases/download/clash-v0.2.0/lume_0.2.0_amd64.deb) | [Linux 指南](./Clash/Linux/README.md) |
+
+```bash
+curl -fLO https://github.com/huixuyun/Huixuyun-app/releases/download/clash-v0.2.0/lume_0.2.0_amd64.deb
+```
+
+```bash
+sudo apt install -y ./lume_0.2.0_amd64.deb
+```
+
+```bash
+sudo systemctl enable --now lume-daemon.service
+```
+
+装好后在应用菜单打开 **Lume**。以后的新版本在软件里直接升级。
 
 ---
 
