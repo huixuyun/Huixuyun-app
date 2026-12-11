@@ -1,0 +1,27 @@
+{
+  "product": "HuixuClash",
+  "category": "Clash",
+  "version": "0.2.0",
+  "tag": "clash-v0.2.0",
+  "release_url": "https://github.com/huixuyun/Huixuyun-app/releases/tag/clash-v0.2.0",
+  "checksums_url": "https://github.com/huixuyun/Huixuyun-app/releases/download/clash-v0.2.0/SHA256SUMS.txt",
+  "contact": "huixuyun@gmail.com",
+  "notes": [
+    "软件内检查更新、一键升级，新版本启动失败会自动退回",
+    "添加受保护应用支持多选，名单改动立即生效",
+    "修复部分应用实际没有被保护到的问题",
+    "修复节点超时导致的反复断网",
+    "自带推荐分流规则，开箱即用",
+    "新增开机与退出时的代理开关设置",
+    "帮助中心全新设计"
+  ],
+  "assets": {
+    "linux_x86_64_deb": {
+      "filename": "lume_0.2.0_amd64.deb",
+      "url": "https://github.com/huixuyun/Huixuyun-app/releases/download/clash-v0.2.0/lume_0.2.0_amd64.deb",
+      "sha256": "7cb1436781af9383143450482dc95a5d1c6f46dd41979d7113de350e2a28b7ff",
+      "size": 60246042,
+      "signature": "ea35df504c43c89c597f66aac0a9b2b53c203207b9a9a0216061a99dfe4ee527efc10bd22303560e2d74a5c470aeb947ae3f84aaf78ccb4ebea36d1b482a5301"
+    }
+  }
+}
