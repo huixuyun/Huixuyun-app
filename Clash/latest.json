@@ -1,27 +1,26 @@
 {
   "product": "HuixuClash",
   "category": "Clash",
-  "version": "0.2.0",
-  "tag": "clash-v0.2.0",
-  "release_url": "https://github.com/huixuyun/Huixuyun-app/releases/tag/clash-v0.2.0",
-  "checksums_url": "https://github.com/huixuyun/Huixuyun-app/releases/download/clash-v0.2.0/SHA256SUMS.txt",
+  "version": "0.2.1",
+  "tag": "clash-v0.2.1",
+  "release_url": "https://github.com/huixuyun/Huixuyun-app/releases/tag/clash-v0.2.1",
+  "checksums_url": "https://github.com/huixuyun/Huixuyun-app/releases/download/clash-v0.2.1/SHA256SUMS.txt",
   "contact": "huixuyun@gmail.com",
   "notes": [
-    "软件内检查更新、一键升级，新版本启动失败会自动退回",
-    "添加受保护应用支持多选，名单改动立即生效",
-    "修复部分应用实际没有被保护到的问题",
-    "修复节点超时导致的反复断网",
-    "自带推荐分流规则，开箱即用",
-    "新增开机与退出时的代理开关设置",
-    "帮助中心全新设计"
+    "新增“放行名单”：可自选系统服务或应用，在断网锁定期间仍能直连（默认含 Tailscale、ToDesk）",
+    "放行的应用会绕开代理虚拟网卡，并能解析域名",
+    "断网保护的开启与关闭方法统一写入帮助中心，页面更简洁",
+    "逐项修复界面控件与后台保护逻辑的大量问题，提升稳定性",
+    "卸载软件时清理全部防护规则与 MITM 证书，恢复电脑原有网络"
   ],
   "assets": {
     "linux_x86_64_deb": {
-      "filename": "lume_0.2.0_amd64.deb",
-      "url": "https://github.com/huixuyun/Huixuyun-app/releases/download/clash-v0.2.0/lume_0.2.0_amd64.deb",
-      "sha256": "7cb1436781af9383143450482dc95a5d1c6f46dd41979d7113de350e2a28b7ff",
-      "size": 60246042,
-      "signature": "ea35df504c43c89c597f66aac0a9b2b53c203207b9a9a0216061a99dfe4ee527efc10bd22303560e2d74a5c470aeb947ae3f84aaf78ccb4ebea36d1b482a5301"
+      "filename": "lume_0.2.1_amd64.deb",
+      "url": "https://github.com/huixuyun/Huixuyun-app/releases/download/clash-v0.2.1/lume_0.2.1_amd64.deb",
+      "sha256": "fd6739641ecc47e9ba5542f822f61a9e1d93cb63895ff4e64b71a65278a2750e",
+      "size": 61000236,
+      "signature": "f046588da79d757c858af73194294564007202dd8285ce450429a91198eaec5241c2895910a4dc1db0baf483076e7c4d3e588f9a4868e3b8faf2fbcbdeac290b"
     }
-  }
+  },
+  "manifest_signature": "934d741c1f92356be96babddad3c2564b1215887fd06cdc94f742d0dabfe53cc84aaa845a43af0559933259334789b901d0703a5333163d018c52c31abca2d0f"
 }
