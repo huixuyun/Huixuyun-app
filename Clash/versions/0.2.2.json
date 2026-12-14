@@ -1,0 +1,27 @@
+{
+  "product": "Lume",
+  "category": "Clash",
+  "version": "0.2.2",
+  "tag": "clash-v0.2.2",
+  "release_url": "https://github.com/huixuyun/Huixuyun-app/releases/tag/clash-v0.2.2",
+  "checksums_url": "https://github.com/huixuyun/Huixuyun-app/releases/download/clash-v0.2.2/SHA256SUMS.txt",
+  "contact": "https://github.com/huixuyun/Huixuyun-app/issues",
+  "notes": [
+    "自本版起 Lume 以免费软件许可发布：可免费使用和原样分享，不得售卖。",
+    "用户服务协议、隐私政策、权限说明、免责声明和许可声明全部重写；首次打开时请你确认一次。",
+    "协议、政策和更新日志的阅读窗口重做：每次只打开一篇，目录可跳转，可在本文中查找。",
+    "「设置 › 常规」新增“自动检查更新”开关。",
+    "检查更新遇到偶发网络错误时自动重试；手动检查失败时可直接重试。",
+    "随包代理核心（GPL-3.0）对应源代码：sing-box https://github.com/SagerNet/sing-box/tree/v1.14.4 ，mihomo https://github.com/MetaCubeX/mihomo/tree/v1.19.34"
+  ],
+  "assets": {
+    "linux_x86_64_deb": {
+      "filename": "lume_0.2.2_amd64.deb",
+      "url": "https://github.com/huixuyun/Huixuyun-app/releases/download/clash-v0.2.2/lume_0.2.2_amd64.deb",
+      "sha256": "b61ad5748b497dbbb4f8a621f3d81e11c99f0fea6536027795894ff9398ce891",
+      "size": 61162154,
+      "signature": "c4307a9eaeea85321ad965294d96ae8b950e53e08a7b88d66a871e843e865118ad2dacde80bc037b2a771c33e0acdf3c7b14c6464913dfdd111cb5ac06428603"
+    }
+  },
+  "manifest_signature": "2718c6a4afbd917a5b188cc1406be19ec9eaffba3b2bb615fa385cd8a95a52f1bf4611b2577316677bfef0e023808a16ae3c4c4a07737c5a806e763f050ec00e"
+}
