@@ -39,8 +39,10 @@ curl -fLO https://github.com/huixuyun/Huixuyun-app/releases/download/shell-v0.1.
 
 | 系统平台 / 组件 | 安装包直链 | 说明 | 指南 |
 | :--- | :--- | :--- | :--- |
-| **Linux 桌面端 (x86_64)** | [huixudesk-client-0.2.0-linux-x86_64.deb](https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-client-0.2.0-linux-x86_64.deb) | 含客户端与后台守护进程 `huixudesk-daemon` | [Linux 指南](./Desk/Linux/README.md) |
-| **Android 移动端 (ARM64)** | [huixudesk-android-0.2.0-arm64-v8a.apk](https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-android-0.2.0-arm64-v8a.apk) | Android 8.0+ 主控客户端（开发测试包） | [Android 指南](./Desk/Android/README.md) |
+| **Linux 桌面安装包 (.deb)** | [huixudesk-client-0.2.0-linux-x86_64.deb](https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-client-0.2.0-linux-x86_64.deb) | Ubuntu / Debian 安装包（含守护进程自动注册） | [Linux 指南](./Desk/Linux/README.md) |
+| **Linux 单文件版 (.AppImage)** | [huixudesk-client-0.2.0-linux-x86_64.AppImage](https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-client-0.2.0-linux-x86_64.AppImage) | Fedora / Arch / openSUSE / Ubuntu 即开即用 | [Linux 指南](./Desk/Linux/README.md) |
+| **Linux 绿色便携包 (.tar.gz)** | [huixudesk-client-0.2.0-linux-x86_64-portable.tar.gz](https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-client-0.2.0-linux-x86_64-portable.tar.gz) | 免 root 权限解压即运行 | [Linux 指南](./Desk/Linux/README.md) |
+| **Android 移动端 (ARM64)** | [huixudesk-android-0.2.0-arm64-v8a.apk](https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-android-0.2.0-arm64-v8a.apk) | Android 8.0+ 手机/平板客户端（支持应用内检查更新） | [Android 指南](./Desk/Android/README.md) |
 | **自建中继/信令服务端 (Linux x86_64)** | [huixudesk-server-0.2.0-linux-x86_64.tar.gz](https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-server-0.2.0-linux-x86_64.tar.gz) | 单文件服务端 + systemd / Caddy / Nginx 模板 | [Linux 指南](./Desk/Linux/README.md) |
 | **绿色免安装受控端 SOS (Linux x86_64)** | [huixudesk-sos-0.2.0-linux-x86_64.tar.gz](https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-sos-0.2.0-linux-x86_64.tar.gz) | 纯 Rust 轻量免安装临时受控端 | [Linux 指南](./Desk/Linux/README.md) |
 | **Web 临时协助静态包** | [huixudesk-web-assist-0.2.0.tar.gz](https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-web-assist-0.2.0.tar.gz) | 配合自建服务端使用，浏览器免安装接入 | [Linux 指南](./Desk/Linux/README.md) |
@@ -49,7 +51,7 @@ curl -fLO https://github.com/huixuyun/Huixuyun-app/releases/download/shell-v0.1.
 **Ubuntu / Debian 一键安装：**
 
 ```bash
-curl -fLO https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-client-0.2.0-linux-x86_64.deb && sudo apt install -y ./huixudesk-client-0.2.0-linux-x86_64.deb
+curl -fLO 'https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-client-0.2.0-linux-x86_64.deb' && sudo apt install -y './huixudesk-client-0.2.0-linux-x86_64.deb'
 ```
 
 ---
