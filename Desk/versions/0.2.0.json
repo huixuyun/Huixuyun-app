@@ -19,44 +19,44 @@
     "linux_x86_64_deb": {
       "filename": "huixudesk-client-0.2.0-linux-x86_64.deb",
       "url": "https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-client-0.2.0-linux-x86_64.deb",
-      "sha256": "2071af27bb538a970fb58b6bf5b1fa125b15f4704a5aca915c530cfba17fd9de",
-      "size": 12742978
+      "sha256": "101383eb5856c65a51f7568e84098682a58a81b7fa94b2d6ac6b9eb9859b0f38",
+      "size": 12744386
     },
     "linux_x86_64_appimage": {
       "filename": "huixudesk-client-0.2.0-linux-x86_64.AppImage",
       "url": "https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-client-0.2.0-linux-x86_64.AppImage",
-      "sha256": "9e207d519014e9a2c76d26a793caba5593bcc025a753113ca5a781778c74cfcf",
-      "size": 14756344
+      "sha256": "f3cd3af8706808e2103ce73136d3f7fe57a3052a760cff5ceb5225a52606508a",
+      "size": 14760440
     },
     "linux_x86_64_portable": {
       "filename": "huixudesk-client-0.2.0-linux-x86_64-portable.tar.gz",
       "url": "https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-client-0.2.0-linux-x86_64-portable.tar.gz",
-      "sha256": "f70be8c535c6058e2e745f93d88bdd65bbe04bf414895224ea4741c34d699160",
-      "size": 15086253
+      "sha256": "39fb03b13bca5052ce9eb7a0a9439f8948eb53c5fbaaf2eb61c04a778aaee04e",
+      "size": 15094396
     },
     "android_arm64_apk": {
       "filename": "huixudesk-android-0.2.0-arm64-v8a.apk",
       "url": "https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-android-0.2.0-arm64-v8a.apk",
-      "sha256": "e513bfa97e806461cf1f2c518b990c7157c91a75af7590ac49505382e2786bfc",
-      "size": 56683765
+      "sha256": "1f36e27dac9c71dbfc7277767cee39e46682914ac331401d42027e989b498a54",
+      "size": 56728901
     },
     "linux_x86_64_server": {
       "filename": "huixudesk-server-0.2.0-linux-x86_64.tar.gz",
       "url": "https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-server-0.2.0-linux-x86_64.tar.gz",
-      "sha256": "122b4742b52840dbad892760ba72192d4c4c3facf0fce0afb90e8d1b0ac0f92d",
-      "size": 4061391
+      "sha256": "0c862530755e69ac83606d32aa87126dbfd84769be941a2a8355eadf1dc0e978",
+      "size": 4061393
     },
     "linux_x86_64_sos": {
       "filename": "huixudesk-sos-0.2.0-linux-x86_64.tar.gz",
       "url": "https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-sos-0.2.0-linux-x86_64.tar.gz",
-      "sha256": "a7f2c76974029f315e2ed679c7f2b5b9e8a65b2d1c66984d3354d111774d1a05",
+      "sha256": "563741c04c907b1a9feb5ffc8b990cd93a5c8517d26972479a4fa8edd9bd2e15",
       "size": 1321802
     },
     "web_assist": {
       "filename": "huixudesk-web-assist-0.2.0.tar.gz",
       "url": "https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-web-assist-0.2.0.tar.gz",
-      "sha256": "0bc898fe8e37e15be4a5b278f768f17aa47539c7608fe3d8a696f837213f931f",
-      "size": 521268
+      "sha256": "bd5ef087191d338ae9052b7586b8331216565f9aa31a8001efd8d6c3ffdd7760",
+      "size": 521264
     }
   }
 }
