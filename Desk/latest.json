@@ -4,59 +4,59 @@
   "version": "0.2.0",
   "tag": "desk-v0.2.0",
   "prerelease": true,
-  "published_at": "2026-12-30T04:25:05Z",
+  "published_at": "2026-12-30T09:09:16Z",
   "homepage_url": "https://github.com/huixuyun/Huixuyun-app/tree/main/Desk",
   "release_url": "https://github.com/huixuyun/Huixuyun-app/releases/tag/desk-v0.2.0",
   "checksums_url": "https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/SHA256SUMS.txt",
   "contact": "huixuyun@gmail.com",
   "notes": [
-    "重构连接竞速与全尺寸路径准入：后台缓存 STUN 反射端点，250ms Happy Eyeballs 并发竞速、握手停滞 450ms 自动切 TCP-443 中继与 1200 字节探测包准入。",
-    "重构传输感知媒体管线与单在途渐进清晰度锚点：TCP-443 可靠流禁用残缺分片有损拼帧，彻底解决跨网连接首屏马赛克糊屏。",
-    "移动端体验优化：远端断开自动退回连接首页提示（方案 A）、修复远控画布系统软键盘自关问题，并提升默认均衡档缩比文字清晰度。",
-    "全端界面文案精简：移除桌面与移动端各级菜单下方多余小字描述，将面向用户的底层技术术语全面替换为通俗易懂的日常中文与地道英文。"
+    "修复代理环境下中继建连耗时与虚拟网段冲突：MagicSock 内部虚拟中继路由隔离至 203.0.113.0/24，UDP 注册就绪即后台单飞预热 TCP-443 隧道，450ms 停滞即 0ms 接力。",
+    "编码水位背压耦合与可靠流拥塞控制：视频编码线程实时耦合 Quinn 384 KiB 发送缓冲水位（0% 队头挤丢），新增抗代理分段抖动的 TCP-443 可靠流 GCC 双态门限与 2.4 Mbps 健康保底。",
+    "修复极清 4:4:4 画面模糊与 BGRx 无法无损收敛：极清模式强制锁定 1:1 原生采集分辨率，CPU/GPU 统一屏蔽 X11/GDI BGRx 第 4 字节差异并支持窄预算 32x32 渐进精修，确定性收敛至 1:1 无损。",
+    "移动端交互与全端文案精简：远端断开自动退回首页提示、修复远控软键盘自关，并精简全端冗余技术术语描述。"
   ],
   "assets": {
     "linux_x86_64_deb": {
       "filename": "huixudesk-client-0.2.0-linux-x86_64.deb",
       "url": "https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-client-0.2.0-linux-x86_64.deb",
-      "sha256": "b01f417ba327587992d3883931aa5ade13aefac21e231b54b9385bf7d6f8b341",
-      "size": 12758714
+      "sha256": "f83fdd894e84d13cb8202d0c957cf841e26552ca6a6c486d25ab63382293344a",
+      "size": 12766322
     },
     "linux_x86_64_appimage": {
       "filename": "huixudesk-client-0.2.0-linux-x86_64.AppImage",
       "url": "https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-client-0.2.0-linux-x86_64.AppImage",
-      "sha256": "89e1cf7006451eec7e6f2733a56afcab870d96222d1d4deabf8e952d5ee87661",
-      "size": 14776824
+      "sha256": "df9e7adcfa84479f3245ea19a2c8169f2edde8a20c8249cd0efe5bdc08c18c5f",
+      "size": 14789112
     },
     "linux_x86_64_portable": {
       "filename": "huixudesk-client-0.2.0-linux-x86_64-portable.tar.gz",
       "url": "https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-client-0.2.0-linux-x86_64-portable.tar.gz",
-      "sha256": "84ad5093a5b892947d761bbf8ab457202a81cf4265990b299183a242472f61e8",
-      "size": 15112875
+      "sha256": "e3983d233a078cbb58894f3b1a554bc416918affc634c58248fab407759c3ffe",
+      "size": 15122120
     },
     "android_arm64_apk": {
       "filename": "huixudesk-android-0.2.0-arm64-v8a.apk",
       "url": "https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-android-0.2.0-arm64-v8a.apk",
-      "sha256": "aea21a41d86c4b4a3d842aa538c550949cd6acb9eaf2de77ec9c8f3bd70fee8a",
-      "size": 56929165
+      "sha256": "22d00780179d31fb1e22a0d4aa950dfd8a159e8c6560eec5ff3a4c8a5ba9c1fd",
+      "size": 57009293
     },
     "linux_x86_64_server": {
       "filename": "huixudesk-server-0.2.0-linux-x86_64.tar.gz",
       "url": "https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-server-0.2.0-linux-x86_64.tar.gz",
-      "sha256": "85adb80e605dc362bd8eb45896ae12674fd996caaac8bd5491e90a181892dd11",
-      "size": 4063456
+      "sha256": "49ca6cacda1f3b63de1dac1f623d349209e562159eec25ccbd378ebf65c52a69",
+      "size": 4063447
     },
     "linux_x86_64_sos": {
       "filename": "huixudesk-sos-0.2.0-linux-x86_64.tar.gz",
       "url": "https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-sos-0.2.0-linux-x86_64.tar.gz",
-      "sha256": "b532c91451c1d56a03d5a37e510c53c13144c91c6c415746b876007bd77b3d3f",
-      "size": 1323957
+      "sha256": "f475af4c08313aac707c1317ddc5ea80d5b74e3f1e60681b115030416e38f464",
+      "size": 1325690
     },
     "web_assist": {
       "filename": "huixudesk-web-assist-0.2.0.tar.gz",
       "url": "https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-web-assist-0.2.0.tar.gz",
-      "sha256": "09f8459c7cf0910bf830a917f39f1df3a608e6c29e99adca034c5d8a27fef587",
-      "size": 521266
+      "sha256": "e3fa35578c0a58cefed4f0c66ab7b674903bb38b0b82ea63f5a168aeae2bc09e",
+      "size": 521269
     }
   }
 }
