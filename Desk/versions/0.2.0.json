@@ -4,59 +4,59 @@
   "version": "0.2.0",
   "tag": "desk-v0.2.0",
   "prerelease": true,
-  "published_at": "2026-12-30T00:04:19Z",
+  "published_at": "2026-12-30T04:25:05Z",
   "homepage_url": "https://github.com/huixuyun/Huixuyun-app/tree/main/Desk",
   "release_url": "https://github.com/huixuyun/Huixuyun-app/releases/tag/desk-v0.2.0",
   "checksums_url": "https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/SHA256SUMS.txt",
   "contact": "huixuyun@gmail.com",
   "notes": [
-    "完成全栈连续 5 轮 4 轨红队安全与架构审查零缺陷收口，默认启用清爽浅色霜白液态玻璃主题并默认关闭断连自动锁屏。",
-    "上线第五代 VLF5 正交块语义暗场微去块、条带级独立微 RS-FEC、蜂窝网 TCP-443 零重握手热切、视口动态预缩放与 GPU RCAS 5-Tap 抗振铃锐化。",
-    "移动端上线各向同性弹道触控、可拖拽常驻虚拟鼠标操控舱与双层极客软键盘条；桌面被控端新增 48px 液态玻璃悬浮球一键断开（不误锁本机）。",
-    "Linux 提供 .deb、跨发行版单文件 .AppImage 与免 root 便携包 portable.tar.gz；内置 L1 原生扩展中心、双源免限流检查更新、多系统下载面板及最新私有服务端生产部署教程。"
+    "重构连接竞速与全尺寸路径准入：后台缓存 STUN 反射端点，250ms Happy Eyeballs 并发竞速、握手停滞 450ms 自动切 TCP-443 中继与 1200 字节探测包准入。",
+    "重构传输感知媒体管线与单在途渐进清晰度锚点：TCP-443 可靠流禁用残缺分片有损拼帧，彻底解决跨网连接首屏马赛克糊屏。",
+    "移动端体验优化：远端断开自动退回连接首页提示（方案 A）、修复远控画布系统软键盘自关问题，并提升默认均衡档缩比文字清晰度。",
+    "全端界面文案精简：移除桌面与移动端各级菜单下方多余小字描述，将面向用户的底层技术术语全面替换为通俗易懂的日常中文与地道英文。"
   ],
   "assets": {
     "linux_x86_64_deb": {
       "filename": "huixudesk-client-0.2.0-linux-x86_64.deb",
       "url": "https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-client-0.2.0-linux-x86_64.deb",
-      "sha256": "dd356daa776c2e6b64b2ac7106d7f0dec8de07416cc44b8d77364b86b3c1eff8",
-      "size": 12765442
+      "sha256": "b01f417ba327587992d3883931aa5ade13aefac21e231b54b9385bf7d6f8b341",
+      "size": 12758714
     },
     "linux_x86_64_appimage": {
       "filename": "huixudesk-client-0.2.0-linux-x86_64.AppImage",
       "url": "https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-client-0.2.0-linux-x86_64.AppImage",
-      "sha256": "b3af12c495f5eedcb8e16dda94fb6daf078cc37466a86fb8eb8a6c7fdf7dea36",
-      "size": 14780920
+      "sha256": "89e1cf7006451eec7e6f2733a56afcab870d96222d1d4deabf8e952d5ee87661",
+      "size": 14776824
     },
     "linux_x86_64_portable": {
       "filename": "huixudesk-client-0.2.0-linux-x86_64-portable.tar.gz",
       "url": "https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-client-0.2.0-linux-x86_64-portable.tar.gz",
-      "sha256": "201df167359ac3b050d468167f3cbf4d723e6795723e7325093d144f94fb5fed",
-      "size": 15114653
+      "sha256": "84ad5093a5b892947d761bbf8ab457202a81cf4265990b299183a242472f61e8",
+      "size": 15112875
     },
     "android_arm64_apk": {
       "filename": "huixudesk-android-0.2.0-arm64-v8a.apk",
       "url": "https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-android-0.2.0-arm64-v8a.apk",
-      "sha256": "825c4ae66389278ae9c6c55e10a89c9a1dd90f4a785ca91dadbb960195c64b5d",
-      "size": 56874317
+      "sha256": "aea21a41d86c4b4a3d842aa538c550949cd6acb9eaf2de77ec9c8f3bd70fee8a",
+      "size": 56929165
     },
     "linux_x86_64_server": {
       "filename": "huixudesk-server-0.2.0-linux-x86_64.tar.gz",
       "url": "https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-server-0.2.0-linux-x86_64.tar.gz",
-      "sha256": "c0add332005872c41e131116c1897752198c3526244e499ed47bdf7cbb8ac686",
-      "size": 4063450
+      "sha256": "85adb80e605dc362bd8eb45896ae12674fd996caaac8bd5491e90a181892dd11",
+      "size": 4063456
     },
     "linux_x86_64_sos": {
       "filename": "huixudesk-sos-0.2.0-linux-x86_64.tar.gz",
       "url": "https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-sos-0.2.0-linux-x86_64.tar.gz",
-      "sha256": "347ac13ab20721507529536655d34621f28fa723551bd62d7252870afd294afc",
-      "size": 1321997
+      "sha256": "b532c91451c1d56a03d5a37e510c53c13144c91c6c415746b876007bd77b3d3f",
+      "size": 1323957
     },
     "web_assist": {
       "filename": "huixudesk-web-assist-0.2.0.tar.gz",
       "url": "https://github.com/huixuyun/Huixuyun-app/releases/download/desk-v0.2.0/huixudesk-web-assist-0.2.0.tar.gz",
-      "sha256": "cdb4cd9fbed5e74283a9ac3a82d723bd5f623873672b6c2d74a9594740dc9e0a",
-      "size": 521267
+      "sha256": "09f8459c7cf0910bf830a917f39f1df3a608e6c29e99adca034c5d8a27fef587",
+      "size": 521266
     }
   }
 }
